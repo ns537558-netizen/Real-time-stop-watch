@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+  <link rel="stylesheet" href="style.css">
+<body>
+     <h1>🕒 Real-Time Digital Clock</h1>
+    <div id="clock">Loading...</div>
+
+    <h1>⏱ Stop Watch (Without Socket)</h1>
+    <div id="localStopwatch">00:00:00</div>
+    <button onclick="startLocal()">Start</button>
+    <button onclick="stopLocal()">Stop</button>
+    <button onclick="resetLocal()">Reset</button>
+
+    <h1>🌍 Stop Watch (With Socket - Real-Time)</h1>
+    <div id="socketStopwatch">00</div>
+    <button onclick="startSocket()">Start</button>
+    <button onclick="stopSocket()">Stop</button>
+    <button onclick="resetSocket()">Reset</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
